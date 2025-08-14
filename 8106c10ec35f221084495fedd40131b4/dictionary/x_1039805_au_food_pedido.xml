@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="54a3466ac393221084495fedd40131cc" extends="task" label="Pedido" max_length="40" name="x_1039805_au_food_pedido" type="collection">
+        <element label="Telefone" max_length="40" name="telefone" type="phone_number_e164"/>
+        <element label="Data do pedido" max_length="40" name="data_do_pedido" type="glide_date"/>
+        <element label="Preço total" max_length="40" name="preco_total" type="price"/>
+        <element label="Quantidade" max_length="40" name="quantidade" type="integer"/>
+        <element label="E-mail" max_length="40" name="e_mail" type="string"/>
+        <element label="Preço unitario" max_length="20" name="preco_unitario" type="price"/>
+        <element label="Nome do Cliente" max_length="40" name="nome_do_cliente" type="string"/>
+        <element choice="1" label="Tipo" max_length="40" name="tipo" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Produto" sequence="0" value="produto"/>
+                <element inactive_on_update="false" label="Serviço" sequence="1" value="servico"/>
+            </choice>
+        </element>
+        <element choice="1" label="Serviço" max_length="40" name="servico" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Banho e Tosa" sequence="0" value="banho_e_tosa"/>
+                <element inactive_on_update="false" label="Hotel" sequence="2" value="hotel"/>
+                <element inactive_on_update="false" label="Tosa higienica" sequence="1" value="tosa_higienica"/>
+            </choice>
+        </element>
+        <element label="Produto" max_length="32" name="produto" reference="x_1039805_au_food_produtos" type="reference"/>
+    </element>
+</database>

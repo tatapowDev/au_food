@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="sub_categoria" table="x_1039805_au_food_produtos" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>sub_categoria</element>
+            <name>x_1039805_au_food_produtos</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-13 13:34:33</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sub_categoria</sys_name>
+            <sys_package display_value="AU Food" source="x_1039805_au_food">8106c10ec35f221084495fedd40131b4</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AU Food">8106c10ec35f221084495fedd40131b4</sys_scope>
+            <sys_update_name>sys_choice_x_1039805_au_food_produtos_sub_categoria</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-13 13:34:33</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>alimentos</dependent_value>
+            <element>sub_categoria</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Alimento para Gatos</label>
+            <language>en</language>
+            <name>x_1039805_au_food_produtos</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-13 13:42:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-13 13:42:18</sys_updated_on>
+            <value>alimento_para_gatos</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>alimentos</dependent_value>
+            <element>sub_categoria</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Alimento para Cachorros</label>
+            <language>en</language>
+            <name>x_1039805_au_food_produtos</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-13 13:42:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-13 13:42:18</sys_updated_on>
+            <value>alimento_para_cachorros</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>brinquedos</dependent_value>
+            <element>sub_categoria</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Bolinhas</label>
+            <language>en</language>
+            <name>x_1039805_au_food_produtos</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-13 13:42:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-13 14:07:26</sys_updated_on>
+            <value>Bolinhas</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>brinquedos</dependent_value>
+            <element>sub_categoria</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Ursinhos</label>
+            <language>en</language>
+            <name>x_1039805_au_food_produtos</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-13 13:42:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-13 14:07:26</sys_updated_on>
+            <value>Ursinhos</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>brinquedos</dependent_value>
+            <element>sub_categoria</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Bamboles</label>
+            <language>en</language>
+            <name>x_1039805_au_food_produtos</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-13 13:42:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-13 14:07:26</sys_updated_on>
+            <value>Bamboles</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>acessorios</dependent_value>
+            <element>sub_categoria</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Roupas</label>
+            <language>en</language>
+            <name>x_1039805_au_food_produtos</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-13 13:42:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-13 14:07:26</sys_updated_on>
+            <value>Roupas</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>acessorios</dependent_value>
+            <element>sub_categoria</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Higiene</label>
+            <language>en</language>
+            <name>x_1039805_au_food_produtos</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-13 13:42:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-13 14:07:26</sys_updated_on>
+            <value>Higiene</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

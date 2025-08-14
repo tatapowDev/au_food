@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="68eb28dac353221084495fedd401313e" label="Produtos" max_length="40" name="x_1039805_au_food_produtos" type="collection">
+        <element label="Marca" max_length="32" name="marca" reference="core_company" type="reference"/>
+        <element choice="1" dependent="categoria" dependent_on_field="categoria" label="Sub-categoria" mandatory="true" max_length="40" name="sub_categoria" type="choice" use_dependent_field="true">
+            <choice>
+                <element dependent_value="acessorios" inactive_on_update="false" label="Higiene" sequence="6" value="Higiene"/>
+                <element dependent_value="alimentos" inactive_on_update="false" label="Alimento para Gatos" sequence="0" value="alimento_para_gatos"/>
+                <element dependent_value="brinquedos" inactive_on_update="false" label="Bamboles" sequence="4" value="Bamboles"/>
+                <element dependent_value="alimentos" inactive_on_update="false" label="Alimento para Cachorros" sequence="1" value="alimento_para_cachorros"/>
+                <element dependent_value="brinquedos" inactive_on_update="false" label="Bolinhas" sequence="2" value="Bolinhas"/>
+                <element dependent_value="acessorios" inactive_on_update="false" label="Roupas" sequence="5" value="Roupas"/>
+                <element dependent_value="brinquedos" inactive_on_update="false" label="Ursinhos" sequence="3" value="Ursinhos"/>
+            </choice>
+        </element>
+        <element label="Nome" mandatory="true" max_length="40" name="nome" type="string"/>
+        <element label="Ativo" max_length="40" name="ativo" type="boolean"/>
+        <element choice="1" label="Categoria" mandatory="true" max_length="40" name="categoria" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Brinquedos" sequence="1" value="brinquedos"/>
+                <element inactive_on_update="false" label="Alimentos" sequence="0" value="alimentos"/>
+                <element inactive_on_update="false" label="Acessorios" sequence="2" value="acessorios"/>
+            </choice>
+        </element>
+        <element label="Descrição" mandatory="true" max_length="200" name="descricao" type="string"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pronto" sequence="3" value="4"/>
+                <element inactive_on_update="false" label="Novo" sequence="0" value="1"/>
+                <element inactive_on_update="false" label="Aprovação" sequence="1" value="2"/>
+                <element inactive_on_update="false" label="Cancelado" sequence="2" value="3"/>
+            </choice>
+        </element>
+        <element label="Imagem" max_length="40" name="imagem" type="user_image"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <index name="index">
+            <element name="marca"/>
+        </index>
+    </element>
+</database>

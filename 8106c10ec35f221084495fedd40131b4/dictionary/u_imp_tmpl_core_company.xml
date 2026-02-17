@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="aaebf1dec3d7221084495fedd401315d" extends="sys_import_set_row" label="Imp Tmpl Core Company" max_length="40" name="u_imp_tmpl_core_company" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Manufacturer" label="Manufacturer" max_length="40" name="u_manufacturer" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Number of employees" label="Number of employees" max_length="40" name="u_number_of_employees" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Rank tier" label="Rank tier" max_length="40" name="u_rank_tier" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Coordinates retrieved on" label="Coordinates retrieved on" max_length="40" name="u_coordinates_retrieved_on" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Fiscal year" label="Fiscal year" max_length="40" name="u_fiscal_year" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Market cap" label="Market cap" max_length="40" name="u_market_cap" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Parent" label="Parent" max_length="40" name="u_parent" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Phone" label="Phone" max_length="40" name="u_phone" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Revenue per year" label="Revenue per year" max_length="40" name="u_revenue_per_year" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Lat long error" label="Lat long error" max_length="40" name="u_lat_long_error" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Country" label="Country" max_length="40" name="u_country" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Stock price" label="Stock price" max_length="40" name="u_stock_price" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Name" label="Name" max_length="40" name="u_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Website" label="Website" max_length="40" name="u_website" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Latitude" label="Latitude" max_length="40" name="u_latitude" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=State / Province" label="State / Province" max_length="40" name="u_state___province" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=City" label="City" max_length="40" name="u_city" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Primary" label="Primary" max_length="40" name="u_primary" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Profits" label="Profits" max_length="40" name="u_profits" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Theme" label="Theme" max_length="40" name="u_theme" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Customer" label="Customer" max_length="40" name="u_customer" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Discount" label="Discount" max_length="40" name="u_discount" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Stock symbol" label="Stock symbol" max_length="40" name="u_stock_symbol" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Zip / Postal code" label="Zip / Postal code" max_length="40" name="u_zip___postal_code" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Longitude" label="Longitude" max_length="40" name="u_longitude" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Banner text" label="Banner text" max_length="40" name="u_banner_text" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Notes" label="Notes" max_length="40" name="u_notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Marcas" label="Marcas" max_length="40" name="u_marcas" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Publicly traded" label="Publicly traded" max_length="40" name="u_publicly_traded" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Contact" label="Contact" max_length="40" name="u_contact" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Fax phone" label="Fax phone" max_length="40" name="u_fax_phone" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Street" label="Street" max_length="40" name="u_street" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Vendor" label="Vendor" max_length="40" name="u_vendor" type="string"/>
+    </element>
+</database>

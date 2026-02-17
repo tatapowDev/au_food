@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="bca97d2ec353221084495fedd40131de" label="Estoque" max_length="40" name="x_1039805_au_food_estoque" type="collection">
+        <element attributes="encode_utf8=false" label="Produto" max_length="32" name="produto" reference="x_1039805_au_food_produtos" type="reference"/>
+        <element label="Status" max_length="40" name="status" type="boolean"/>
+        <element label="Quantidade" max_length="40" name="quantidade" type="integer"/>
+        <index name="index">
+            <element name="produto"/>
+        </index>
+    </element>
+</database>
